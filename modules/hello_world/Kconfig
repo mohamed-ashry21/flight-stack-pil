@@ -1,0 +1,5 @@
+menuconfig MODULES_HELLO_WORLD
+	bool "hello_world"
+	default y
+	---help---
+		Enable support for hello_world
