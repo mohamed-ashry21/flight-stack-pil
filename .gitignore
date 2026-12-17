@@ -1,0 +1,37 @@
+# Build output
+build/
+cmake-build-*/
+bin/
+obj/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.a
+*.so
+*.exe
+
+# MATLAB / Simulink
+*.asv
+*.autosave
+*.slxc
+*.mex*
+slprj/
+codegen/
+sccprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+*.mat~
+
+# Logs
+*.log
+*.ulg
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
