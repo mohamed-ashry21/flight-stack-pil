@@ -1,6 +1,6 @@
 # SITL flight logs
 
-Five flights of the simulated quadcopter in PX4 SITL with Gazebo Classic, exported from the `.ulg` logs with `ulog2csv`. Each flight has two files, named by the log's start time:
+Five flights of the simulated quadcopter in PX4 v1.14 SITL with jMAVSim, exported from the `.ulg` logs with `ulog2csv`. Each flight has two files, named by the log's start time:
 
 | File | Topic | Columns |
 |---|---|---|
