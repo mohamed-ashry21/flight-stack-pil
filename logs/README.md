@@ -9,7 +9,6 @@ Five flights of the simulated quadcopter in PX4 v1.14 SITL with jMAVSim, exporte
 
 | Run | Duration |
 |---|---|
-| `06_10_25` | 116 s |
 | `07_17_33` | 107 s |
 | `07_25_34` | 101 s |
 | `07_31_00` | 174 s |
